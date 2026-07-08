@@ -189,7 +189,7 @@ This helps estimate:
 **Mohammed Shoaibulla Shaik**
 
 - GitHub: https://github.com/shoaibshaik011
-- LinkedIn: *(Add your LinkedIn profile here)*
+- LinkedIn: https://www.linkedin.com/in/shoaib-shaik/
 
 ---
 
