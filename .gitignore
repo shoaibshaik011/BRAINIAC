@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+brainiac_env/
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+BraTS2020_Training*/
+BraTS2020_Validation*/
+archive/
+
+# Generated data
+processed/
+slices/
+
+# Trained models
+models/
+*.h5
+*.keras
+*.pth
+*.pt
+
+# Temporary files
+*.log
+# Model files inside code
+code/*.pth
+
+# NumPy outputs
+*.npy
+
+# CSV outputs (if generated)
+risk_features.csv
+css_scores.npy
